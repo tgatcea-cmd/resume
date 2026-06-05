@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tobias Gatti Ceaglio</title>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <style>
+        [x-cloak] { display: none !important; }
+        @media (max-width: 1100px) {
+            table, tr, td { display: block !important; width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; }
+        }
+    </style>
+</head>
+
+<body x-data="{ 
+    email: 'tobigatti88@gmail.com', 
+    copied: false,
+    copy() {
+        navigator.clipboard.writeText(this.email);
+        this.copied = true;
+        new Audio('quack_5.mp3').play();
+        setTimeout(() => this.copied = false, 750);
+    }
+}">
+
+
+<h1 style="text-align: center;">
+    <span @click="copy()" style="cursor: pointer;">Tobias Gatti Ceaglio</span> 
+    | Computer and Network Engineer 
+    <a href="academic_record.pdf" target="_blank">
+        <img src="https://www.upv.es/favicon.ico" alt="UPV" style="vertical-align: middle; width: 32px; height: 32px;">
+    </a>
+</h1>
+
+<div style="text-align: center;">
+    <span x-show="copied" x-cloak>
+        <pre>                                                 
+                                                           ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⣤⣤⣤⣤⣀⣀⠀⠀⠀⠀⠀⠀⠀⠀
+                                                           ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡤⠞⠋⠁⠀⠀⠀⠀⠀⠀⠉⠙⠲⣄⡀⠀⠀⠀⠀
+▗▄▄▄▖▗▖  ▗▖ ▗▄▖ ▗▄▄▄▖▗▖        ▗▄▄▖ ▗▄▖ ▗▄▄▖▗▄▄▄▖▗▄▄▄▖▗▄▄▄ ⠀⠀⠀⠀⠀⠀⠀⠀⡴⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠹⣄⠀⠀⠀
+▐▌   ▐▛▚▞▜▌▐▌ ▐▌  █  ▐▌       ▐▌   ▐▌ ▐▌▐▌ ▐▌ █  ▐▌   ▐▌  █⠀⠀⠀⠀⠀⠀⢀⡞⠁⣀⣀⣀⠀⠀⠀⠀⠀⣀⣠⣤⣤⣤⣤⣄⡀⠘⡆⠀⠀
+▐▛▀▀▘▐▌  ▐▌▐▛▀▜▌  █  ▐▌       ▐▌   ▐▌ ▐▌▐▛▀⠘  █  ▐▛▀▀▘▐▌  █⠀⠀⠀⠀⢰⣿⣿⣿⣿⠉⠉⠉⣹⡆⠀⠀⣿⣿⣿⣿⡇⠀⢀⣀⡿⠀⢹⠀⠀
+▐▙▄▄▖▐▌  ▐▌▐▌ ▐▌▗▄█▄▖▐▙▄▄▖    ▝▚▄▄▖▝▚▄▞▘▐▌  ▗▄█▄▖▐▙▄▄▖▐▙▄▄▀⠀⢀⣀⣠⡬⠿⠿⠟⠓⠚⠛⠉⠉⠉⠙⢲⡈⠉⠉⠉⠉⠉⠉⠀⠀⠀⢸⡆⠀
+▗▄▄▄▖▗▖      ▗▄▄▖▗▖   ▗▄▄▄▖▗▄▄▖ ▗▄▄▖  ▗▄▖  ▗▄▖ ▗▄▄▖ ▗▄▄▄  ⣞⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢳⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇⠀
+  █ ▐▌ ▐▌    ▐▌   ▐▌     █  ▐▌ ▐▌▐▌ ▐▌▐▌ ▐▌▐▌ ▐▌▐▌ ▐▌▐▌  █ ⠉⠓⠶⠶⣶⠶⠶⠶⠖⠒⠒⠒⠒⠒⢦⠀⣸⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇⠀
+  █ ▐▌ ▐▌    ▐▌   ▐▌     █  ▐▛▀⠘ ▐▛▀▚▖▐▌ ▐▌▐▛▀▜▌▐▛▀▚▖▐▌  █ ⠀⠀⠀⠀⠈⠓⠒⠶⠶⠶⠶⠶⡶⠶⠖⠚⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇⠀
+  █ ▝▚▄▞▘    ▝▚▄▄▖▐▙▄▄▖▗▄█▄▖▐▌   ▐▙▄▞▘▝▚▄▞▘▐▌ ▐▌▐▌ ▐▌▐▙▄▄▀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⡇⠀
+                                                           ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣇⠀
+                                                           ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⣄
+                                                           ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈
+                                                           ⠀⠀⠀⠀⠀⠀⠀⢀⡠⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</pre>
+    </span>
+</div>
+
+
+
+<br>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+    <tr valign="top">
+        <td width="33%" style="padding-left: 20px; padding-right: 20px;">
+            <h2>Experience</h2>
+            <h3>Project Manager and Engineer</h3>
+            SDA Sagunto's Church<br>
+            <span class="date">Feb 2025 - Present</span>
+            <ul>
+                <li>Partnering with the Media Director to lead a complete overhaul of live streaming and production infrastructure.</li>
+                <li>Implemented a 3-node High Availability (HA) cluster using Proxmox to virtualize and consolidate critical network services.</li>
+                <li>Redesigned network architecture using VLANs for security and traffic isolation, including dedicated Guest and Casting networks.</li>
+                <li>Deployed OpenWRT-based routing with WireGuard VPN, self-hosted Adguard DNS, and hardened security protocols.</li>
+                <li>Established a 4K live streaming production pipeline with automated HA fallback systems.</li>
+                <li>Architected a ZFS-based NAS solution for cross-departmental resource sharing with automated fortnightly snapshots.</li>
+                <li>Developed a unified management dashboard for producers and oversaw hardware upgrades of legacy systems.</li>
+            </ul>
+
+            <h3>Research and Development Engineer</h3>
+            DISCA UPV, Valencia, Spain<br>
+            <span class="date">Oct 2024 - July 2025</span>
+            <ul>
+                <li>Developed and optimized an autonomous driving system for the JetRacer vehicle using the NVIDIA Jetson Nano platform.</li>
+                <li>Achieved a 5x reduction in actuation latency, decreasing response time from 41ms to 8.3ms per control iteration.</li>
+                <li>Design and implement steering and speed control algorithms (linear, quadratic, and logistic) optimized for real-time embedded environments.</li>
+                <li>Develop a methodology for real-time data acquisition and preprocessing to train CNN models for coordinate regression tasks.</li>
+                <li>Validated system performance on physical tracks, achieving robust navigation in complex, high-speed scenarios.</li>
+                <li>Researched advanced embedded AI optimizations, including JIT compilers and potential Spiking Neural Network (SNN) integration for energy efficiency.</li>
+            </ul>
+        </td>
+
+
+
+        <td width="33%" style="padding-left: 20px; padding-right: 20px;">
+            <h2>Education</h2>
+
+            <h3>Master's in Computer and Network Engineering</h3>
+            <a href="https://www.upv.es/estudios/master/muicr/en/home/" target="_blank">MUICR</a> UPV, 2025 - 2026
+            <br>
+
+            <h3>Bachelor's in Informatics Engineering</h3>
+            <a href="https://www.upv.es/titulaciones/GII/indexc.html" target="_blank">GII</a> UPV, 2021 - 2025
+            <br>
+                        
+            <!-- Soft Skills too-->
+            <!-- <ul>
+                <li><strong>Project Management:</strong> Planning, scope definition, risk assessment, and budget management following PMBOK and ISO21500 standards.</li>
+                <li><strong>Ethics & Legislation:</strong> Understanding of data protection laws (GDPR), intellectual property, and professional deontology.</li>
+                <li><strong>Communication & Leadership:</strong> Effective multidisciplinary teamwork, oral defense of complex projects, and technical writing in English (CEFR B1).</li>
+                <li><strong>Self-Management:</strong> Time management, delegation techniques, and career development planning.</li>
+            </ul> -->
+        </td>
+
+
+
+        <td width="34%" style="padding-left: 20px; padding-right: 20px;">
+            <h2>Skills</h2>
+
+            <div x-data="{ open: false }">
+                <h3 @click="open = !open" style="cursor: pointer;">Computer Architecture & Hardware Design</h3>
+                <ul x-show="open" x-cloak>
+                    <li><strong>Processor Architecture:</strong> Instruction Set Architecture (ISA), specifically x86, ARM, and RISC-V.</li>
+                    <li><strong>FPGA Design & VHDL:</strong> Modeling, verification, and implementation of digital systems on FPGAs using VHDL and Vivado.</li>
+                    <li><strong>Memory Hierarchy:</strong> Management and optimization of Cache (L1/L2/L3) and Main Memory systems.</li>
+                    <li><strong>System-on-Chip (SoC):</strong> Integration of processor cores with custom hardware accelerators.</li>
+                </ul>
+            </div>
+
+            <div x-data="{ open: false }">
+                <h3 @click="open = !open" style="cursor: pointer;">AI & Intelligent Systems</h3>
+                <ul x-show="open" x-cloak>
+                    <li><strong>Machine Learning:</strong> Implementation of supervised and unsupervised learning algorithms.</li>
+                    <li><strong>Deep Learning for Industry:</strong> Image processing and Computer Vision using GPU-based systems and domain-specific architectures.</li>
+                    <li><strong>Edge AI (TinyML):</strong> Deploying intelligence on microcontrollers using TensorFlow Lite and Edge Impulse.</li>
+                </ul>
+            </div>
+
+            <div x-data="{ open: false }">
+                <h3 @click="open = !open" style="cursor: pointer;">Cloud Computing & High Performance Computing (HPC)</h3>
+                <ul x-show="open" x-cloak>
+                    <li><strong>Cloud Resource Management:</strong> Optimization and orchestration of cloud resources using Docker. Elasticity design and automatic scaling.</li>
+                    <li><strong>Parallel Computing:</strong> Development of high-performance applications using shared memory (OpenMP) and distributed memory (MPI).</li>
+                    <li><strong>Distributed Systems:</strong> Design of middleware-based applications (ZeroMQ, RPC, Web Services).</li>
+                    <li><strong>Big Data Frameworks:</strong> Processing intensive data using MapReduce, Apache Hadoop, and Apache Spark ecosystem.</li>
+                </ul>
+            </div>
+
+            <div x-data="{ open: false }">
+                <h3 @click="open = !open" style="cursor: pointer;">IoT & Industrial Computing</h3>
+                <ul x-show="open" x-cloak>
+                    <li><strong>IIoT Architectures:</strong> Design of multi-tier Industrial IoT systems (Edge/Fog/Cloud).</li>
+                    <li><strong>Industrial Protocols:</strong> Mastery of communication standards such as MQTT, BUS CAN, OPC UA, CoAP, and Modbus.</li>
+                    <li><strong>Wireless Sensor Networks (WSN):</strong> Implementation of low-power networks using IEEE 802.15.4, LoRaWAN, and 6LoWPAN.</li>
+                    <li><strong>Robotics & Automation:</strong> Development of control algorithms for mobile robots.</li>
+                </ul>
+            </div>
+
+            <div x-data="{ open: false }">
+                <h3 @click="open = !open" style="cursor: pointer;">Networking & Communications</h3>
+                <ul x-show="open" x-cloak>
+                    <li><strong>TCP/IP Architecture:</strong> Detailed knowledge of all layers (Application to Physical).</li>
+                    <li><strong>Multimedia Transmission:</strong> Image and video compression (JPEG, MPEG). Streaming protocols (HTTP Streaming, RTP/RTCP) and CDNs.</li>
+                    <li><strong>Advanced Networking:</strong> Software-Defined Networking (SDN) and Network Function Virtualization (NFV).</li>
+                </ul>
+            </div>
+
+            <div x-data="{ open: false }">
+                <h3 @click="open = !open" style="cursor: pointer;">Cybersecurity & Dependability</h3>
+                <ul x-show="open" x-cloak>
+                    <li><strong>Ethical Hacking & Penetration Testing:</strong> Offensive security techniques. Web exploitation, network spoofing, and vulnerability assessment.</li>
+                    <li><strong>Secure System Administration:</strong> Hardening of Linux/Unix environments, secure network configuration, and firewall management.</li>
+                    <li><strong>Cryptography & Secure Communications:</strong> Implementation of SSL/TLS, SSH, and data redundancy techniques for integrity.</li>
+                    <li><strong>Dependable Computing:</strong> Design of fault-tolerant systems using hardware/software redundancy.</li>
+                </ul>
+            </div>
+
+            <div x-data="{ open: false }">
+                <h3 @click="open = !open" style="cursor: pointer;">Software Engineering & Programming</h3>
+                <ul x-show="open" x-cloak>
+                    <li><strong>Object-Oriented Programming (OOP):</strong> Advanced mastery of Java and C++. Implementation of complex systems using inheritance, polymorphism, and design patterns.</li>
+                    <li><strong>Data Structures & Algorithms:</strong> Design and analysis of efficient algorithmic solutions.</li>
+                    <li><strong>Software Lifecycle & Methodologies:</strong> Application of agile and traditional methodologies.</li>
+                    <li><strong>Advanced Programming Paradigms:</strong> Functional programming (Haskell), logic programming (Prolog), and concurrent programming.</li>
+                    <li><strong>Testing & Quality:</strong> Unit testing, integration testing, and software validation techniques.</li>
+                </ul>
+            </div>
+
+            <div x-data="{ open: false }">
+                <h3 @click="open = !open" style="cursor: pointer;">Foundational Mathematics</h3>
+                <ul x-show="open" x-cloak>
+                    <li><strong>Linear Algebra:</strong> Matrix calculus, vector spaces, and diagonalization algorithms.</li>
+                    <li><strong>Mathematical Analysis:</strong> Calculus, integration, power series, and numerical methods.</li>
+                    <li><strong>Discrete Mathematics:</strong> Logic, graph theory, combinatorics, and modular arithmetic.</li>
+                    <li><strong>Statistics:</strong> Data analysis, probability distributions, and statistical inference.</li>
+                </ul>
+            </div>
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>
